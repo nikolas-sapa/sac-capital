@@ -88,20 +88,20 @@
     "ticker": "META",
     "side": "buy",
     "status": "closed",
-    "shares": 0.188264,
-    "entry_price": 594.907659,
-    "mark_price": 557.0900268554688,
+    "shares": 12.718017,
+    "entry_price": 568.868648,
+    "mark_price": 649.3400268554688,
     "stop_loss": null,
     "take_profit": null,
     "unrealized_pnl": null,
-    "realized_pnl": -6.951359,
-    "exit_price": 557.0900268554688,
-    "exit_reason": "time_stop",
+    "realized_pnl": 1036.413844,
+    "exit_price": 649.3400268554688,
+    "exit_reason": "concentration_trim",
     "confidence": 0.8577,
     "strategy": "equity_analyst",
     "mode": "paper",
     "opened_at": "2026-06-08T17:55:30.993678+00:00",
-    "closed_at": "2026-06-30T13:51:46.587168+00:00",
+    "closed_at": "2026-12-11T13:44:50.643251+00:00",
     "analysis": null,
     "entries": [
       {
@@ -113,6 +113,76 @@
         "price": 595.866,
         "date": "2026-06-09T13:48:56.289185+00:00",
         "shares": 0.167822
+      },
+      {
+        "price": 592.6,
+        "date": "2026-06-09T14:47:56.793695+00:00",
+        "shares": 0.201898
+      },
+      {
+        "price": 562.27,
+        "date": "2026-06-11T13:16:36.813549+00:00",
+        "shares": 2.10165
+      },
+      {
+        "price": 570.81,
+        "date": "2026-06-12T16:37:35.457658+00:00",
+        "shares": 0.005641999999999481
+      },
+      {
+        "price": 570.81,
+        "date": "2026-06-12T16:37:35.457658+00:00",
+        "shares": 0.28655200000000036
+      },
+      {
+        "price": 570.81,
+        "date": "2026-06-12T16:37:35.457658+00:00",
+        "shares": 1.809971
+      },
+      {
+        "price": 569.73,
+        "date": "2026-06-17T19:34:26.921130+00:00",
+        "shares": 1.755187
+      },
+      {
+        "price": 567.48,
+        "date": "2026-06-18T13:36:12.039839+00:00",
+        "shares": 1.5818359999999996
+      },
+      {
+        "price": 567.48,
+        "date": "2026-06-18T13:36:12.039839+00:00",
+        "shares": 0.18003000000000036
+      },
+      {
+        "price": 567.51,
+        "date": "2026-06-19T14:06:02.004426+00:00",
+        "shares": 0.5477540000000001
+      },
+      {
+        "price": 567.51,
+        "date": "2026-06-19T14:06:02.004426+00:00",
+        "shares": 0.011315000000000408
+      },
+      {
+        "price": 567.51,
+        "date": "2026-06-19T14:06:02.004426+00:00",
+        "shares": 1.566485
+      },
+      {
+        "price": 569.902165,
+        "date": "2026-06-19T19:54:50.765138+00:00",
+        "shares": 1.1111960000000003
+      },
+      {
+        "price": 569.902165,
+        "date": "2026-06-19T19:54:50.765138+00:00",
+        "shares": 0.9677339999999999
+      },
+      {
+        "price": 573.26,
+        "date": "2026-06-22T14:08:08.679563+00:00",
+        "shares": 0.4025029999999996
       }
     ]
   },
@@ -121,20 +191,20 @@
     "ticker": "NVDA",
     "side": "buy",
     "status": "closed",
-    "shares": 0.77089,
-    "entry_price": 210.131311,
-    "mark_price": 196.58999633789062,
+    "shares": 8.33969,
+    "entry_price": 202.105788,
+    "mark_price": 218.78,
     "stop_loss": null,
     "take_profit": null,
     "unrealized_pnl": null,
-    "realized_pnl": -10.592084,
-    "exit_price": 196.58999633789062,
-    "exit_reason": "time_stop",
+    "realized_pnl": 121.79849,
+    "exit_price": 218.78,
+    "exit_reason": "concentration_trim",
     "confidence": 0.7865,
     "strategy": "equity_analyst",
     "mode": "paper",
     "opened_at": "2026-06-08T17:55:31.328962+00:00",
-    "closed_at": "2026-06-30T13:51:46.587168+00:00",
+    "closed_at": "2026-08-05T17:56:19.437511+00:00",
     "analysis": null,
     "entries": [
       {
@@ -146,6 +216,16 @@
         "price": 210.226,
         "date": "2026-06-09T13:48:56.726183+00:00",
         "shares": 0.713504
+      },
+      {
+        "price": 200.38,
+        "date": "2026-06-11T13:16:37.123777+00:00",
+        "shares": 5.987426
+      },
+      {
+        "price": 204.727704,
+        "date": "2026-06-12T16:37:36.184494+00:00",
+        "shares": 1.5813740000000003
       }
     ]
   },
@@ -211,139 +291,213 @@
     ]
   },
   {
-    "id": "12",
-    "ticker": "META",
+    "id": "15",
+    "ticker": "LLY",
     "side": "buy",
     "status": "open",
-    "shares": 32.27882,
-    "entry_price": 565.669035,
-    "mark_price": 587.9400024414062,
+    "shares": 14.4031,
+    "entry_price": 1135.445201,
+    "mark_price": 1329.22998046875,
     "stop_loss": null,
     "take_profit": null,
-    "unrealized_pnl": 718.88055,
+    "unrealized_pnl": 2791.10156,
     "realized_pnl": null,
     "exit_price": null,
     "exit_reason": null,
-    "confidence": 0.8555,
+    "confidence": 0.7312,
     "strategy": "equity_analyst",
     "mode": "paper",
-    "opened_at": "2026-06-09T14:47:56.793695+00:00",
+    "opened_at": "2026-06-11T13:16:37.429991+00:00",
     "closed_at": null,
-    "analysis": null,
+    "analysis": {
+      "signal_class": "core_dca"
+    },
     "entries": [
       {
-        "price": 592.6,
-        "date": "2026-06-09T14:47:56.793695+00:00",
-        "shares": 0.201898
+        "price": 1136.294,
+        "date": "2026-06-11T13:16:37.429991+00:00",
+        "shares": 0.879995
       },
       {
-        "price": 562.27,
-        "date": "2026-06-11T13:16:36.813549+00:00",
-        "shares": 2.10165
+        "price": 1143.162,
+        "date": "2026-06-12T16:37:37.269178+00:00",
+        "shares": 0.874355
       },
       {
-        "price": 570.81,
-        "date": "2026-06-12T16:37:35.457658+00:00",
-        "shares": 2.102165
+        "price": 1132.656,
+        "date": "2026-06-15T13:27:24.904121+00:00",
+        "shares": 0.70609
       },
       {
-        "price": 569.73,
-        "date": "2026-06-17T19:34:26.921130+00:00",
-        "shares": 1.755187
+        "price": 1109.896,
+        "date": "2026-06-17T19:34:27.523811+00:00",
+        "shares": 0.900804
       },
       {
-        "price": 567.48,
-        "date": "2026-06-18T13:36:12.039839+00:00",
-        "shares": 1.761866
+        "price": 1111.38,
+        "date": "2026-06-18T13:36:13.044353+00:00",
+        "shares": 1.079137
       },
       {
-        "price": 567.51,
-        "date": "2026-06-19T14:06:02.004426+00:00",
-        "shares": 2.114239
+        "price": 1110.998,
+        "date": "2026-06-19T13:04:46.561878+00:00",
+        "shares": 0.899281
       },
       {
-        "price": 569.902165,
-        "date": "2026-06-19T19:54:50.765138+00:00",
-        "shares": 2.07893
+        "price": 1098.512,
+        "date": "2026-06-20T13:13:15.677297+00:00",
+        "shares": 0.910274
       },
       {
-        "price": 573.26,
-        "date": "2026-06-22T14:08:08.679563+00:00",
-        "shares": 2.088809
+        "price": 1099.61,
+        "date": "2026-06-22T14:08:09.514709+00:00",
+        "shares": 0.909087
       },
       {
-        "price": 564.684706,
-        "date": "2026-06-22T19:35:41.191916+00:00",
-        "shares": 2.124947
+        "price": 1102.04,
+        "date": "2026-06-23T13:09:00.577099+00:00",
+        "shares": 0.907375
       },
       {
-        "price": 563.82,
-        "date": "2026-06-23T13:08:59.910426+00:00",
-        "shares": 1.773521
+        "price": 1106.806,
+        "date": "2026-06-24T13:05:18.361276+00:00",
+        "shares": 0.903277
       },
       {
-        "price": 568.91,
-        "date": "2026-06-23T14:20:46.056209+00:00",
-        "shares": 1.753002
+        "price": 1117.084,
+        "date": "2026-06-25T13:08:51.748672+00:00",
+        "shares": 0.895047
       },
       {
-        "price": 562.2,
-        "date": "2026-06-24T13:05:17.731527+00:00",
-        "shares": 2.134472
+        "price": 1195.0,
+        "date": "2026-07-01T04:58:49.936264+00:00",
+        "shares": 1.000475
       },
       {
-        "price": 561.27,
-        "date": "2026-06-24T14:05:55.871760+00:00",
-        "shares": 2.134946
+        "price": 1183.56,
+        "date": "2026-07-01T14:39:39.849389+00:00",
+        "shares": 0.840838
       },
       {
-        "price": 549.601722,
-        "date": "2026-06-25T13:08:51.048854+00:00",
-        "shares": 2.15181
+        "price": 1169.0,
+        "date": "2026-07-13T05:40:31.852605+00:00",
+        "shares": 1.009608
       },
       {
-        "price": 548.235431,
-        "date": "2026-06-25T14:07:43.848871+00:00",
-        "shares": 2.188783
+        "price": 1181.6,
+        "date": "2026-07-13T12:37:20.656181+00:00",
+        "shares": 0.84134
       },
       {
-        "price": 549.304584,
-        "date": "2026-06-26T19:38:40.632863+00:00",
-        "shares": 2.18162
-      },
-      {
-        "price": 612.85,
-        "date": "2026-07-01T14:39:38.799710+00:00",
-        "shares": 1.630975
+        "price": 1172.682,
+        "date": "2026-07-14T12:00:38.399187+00:00",
+        "shares": 0.846117
       }
     ]
   },
   {
-    "id": "14",
-    "ticker": "NVDA",
+    "id": "16",
+    "ticker": "MSFT",
     "side": "buy",
     "status": "open",
-    "shares": 88.297244,
-    "entry_price": 201.039881,
-    "mark_price": 211.94000244140625,
+    "shares": 31.53981,
+    "entry_price": 377.45269,
+    "mark_price": 460.2099914550781,
     "stop_loss": null,
     "take_profit": null,
-    "unrealized_pnl": 962.450711,
+    "unrealized_pnl": 2610.149574,
     "realized_pnl": null,
     "exit_price": null,
     "exit_reason": null,
-    "confidence": 0.7954,
+    "confidence": 0.7061,
     "strategy": "equity_analyst",
     "mode": "paper",
-    "opened_at": "2026-06-11T13:16:37.123777+00:00",
+    "opened_at": "2026-06-11T13:16:37.752469+00:00",
     "closed_at": null,
-    "analysis": null,
+    "analysis": {
+      "signal_class": "core_dca"
+    },
     "entries": [
       {
-        "price": 200.38,
-        "date": "2026-06-11T13:16:37.123777+00:00",
-        "shares": 5.987426
+        "price": 393.001431,
+        "date": "2026-06-11T13:16:37.752469+00:00",
+        "shares": 3.019932
       },
+      {
+        "price": 387.36,
+        "date": "2026-06-12T16:37:37.774923+00:00",
+        "shares": 2.581511
+      },
+      {
+        "price": 378.85,
+        "date": "2026-06-17T19:34:27.838723+00:00",
+        "shares": 2.638731
+      },
+      {
+        "price": 375.24,
+        "date": "2026-06-18T13:36:13.420815+00:00",
+        "shares": 2.639149
+      },
+      {
+        "price": 375.339976,
+        "date": "2026-06-19T13:04:46.938400+00:00",
+        "shares": 3.166979
+      },
+      {
+        "price": 376.35,
+        "date": "2026-06-20T13:13:16.154614+00:00",
+        "shares": 3.162889
+      },
+      {
+        "price": 375.65,
+        "date": "2026-06-20T19:36:53.051041+00:00",
+        "shares": 2.635741
+      },
+      {
+        "price": 379.17,
+        "date": "2026-06-22T14:08:09.851438+00:00",
+        "shares": 3.153994
+      },
+      {
+        "price": 373.557024,
+        "date": "2026-06-24T13:05:18.655364+00:00",
+        "shares": 2.674226
+      },
+      {
+        "price": 361.33,
+        "date": "2026-06-25T13:08:52.109337+00:00",
+        "shares": 2.736278
+      },
+      {
+        "price": 375.43,
+        "date": "2026-07-09T05:43:54.697709+00:00",
+        "shares": 3.13038
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "ticker": "NVDA",
+    "side": "buy",
+    "status": "open",
+    "shares": 123.52953,
+    "entry_price": 203.433908,
+    "mark_price": 140.80999755859375,
+    "stop_loss": null,
+    "take_profit": null,
+    "unrealized_pnl": -7735.902181,
+    "realized_pnl": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "confidence": 0.791,
+    "strategy": "equity_analyst",
+    "mode": "paper",
+    "opened_at": "2026-06-12T16:37:36.184494+00:00",
+    "closed_at": null,
+    "analysis": {
+      "signal_class": "core_dca"
+    },
+    "entries": [
       {
         "price": 204.727704,
         "date": "2026-06-12T16:37:36.184494+00:00",
@@ -418,167 +572,41 @@
         "price": 195.75,
         "date": "2026-07-01T14:39:39.115493+00:00",
         "shares": 5.107643
-      }
-    ]
-  },
-  {
-    "id": "15",
-    "ticker": "LLY",
-    "side": "buy",
-    "status": "open",
-    "shares": 11.706035,
-    "entry_price": 1126.542463,
-    "mark_price": 1115.6800537109375,
-    "stop_loss": null,
-    "take_profit": null,
-    "unrealized_pnl": -127.155742,
-    "realized_pnl": null,
-    "exit_price": null,
-    "exit_reason": null,
-    "confidence": 0.7312,
-    "strategy": "equity_analyst",
-    "mode": "paper",
-    "opened_at": "2026-06-11T13:16:37.429991+00:00",
-    "closed_at": null,
-    "analysis": null,
-    "entries": [
-      {
-        "price": 1136.294,
-        "date": "2026-06-11T13:16:37.429991+00:00",
-        "shares": 0.879995
       },
       {
-        "price": 1143.162,
-        "date": "2026-06-12T16:37:37.269178+00:00",
-        "shares": 0.874355
+        "price": 203.397103,
+        "date": "2026-07-09T05:43:54.127013+00:00",
+        "shares": 7.348619
       },
       {
-        "price": 1132.656,
-        "date": "2026-06-15T13:27:24.904121+00:00",
-        "shares": 0.70609
+        "price": 209.832968,
+        "date": "2026-07-13T05:40:31.134204+00:00",
+        "shares": 5.688282
       },
       {
-        "price": 1109.896,
-        "date": "2026-06-17T19:34:27.523811+00:00",
-        "shares": 0.900804
+        "price": 210.125871,
+        "date": "2026-07-13T12:26:30.525633+00:00",
+        "shares": 6.162305
       },
       {
-        "price": 1111.38,
-        "date": "2026-06-18T13:36:13.044353+00:00",
-        "shares": 1.079137
+        "price": 211.7,
+        "date": "2026-07-15T11:09:33.303297+00:00",
+        "shares": 6.137866
       },
       {
-        "price": 1110.998,
-        "date": "2026-06-19T13:04:46.561878+00:00",
-        "shares": 0.899281
+        "price": 207.76,
+        "date": "2026-07-16T13:54:44.932096+00:00",
+        "shares": 4.813246
       },
       {
-        "price": 1098.512,
-        "date": "2026-06-20T13:13:15.677297+00:00",
-        "shares": 0.910274
+        "price": 204.02,
+        "date": "2026-07-17T14:35:41.464230+00:00",
+        "shares": 4.90124
       },
       {
-        "price": 1099.61,
-        "date": "2026-06-22T14:08:09.514709+00:00",
-        "shares": 0.909087
-      },
-      {
-        "price": 1102.04,
-        "date": "2026-06-23T13:09:00.577099+00:00",
-        "shares": 0.907375
-      },
-      {
-        "price": 1106.806,
-        "date": "2026-06-24T13:05:18.361276+00:00",
-        "shares": 0.903277
-      },
-      {
-        "price": 1117.084,
-        "date": "2026-06-25T13:08:51.748672+00:00",
-        "shares": 0.895047
-      },
-      {
-        "price": 1195.0,
-        "date": "2026-07-01T04:58:49.936264+00:00",
-        "shares": 1.000475
-      },
-      {
-        "price": 1183.56,
-        "date": "2026-07-01T14:39:39.849389+00:00",
-        "shares": 0.840838
-      }
-    ]
-  },
-  {
-    "id": "16",
-    "ticker": "MSFT",
-    "side": "buy",
-    "status": "open",
-    "shares": 28.40943,
-    "entry_price": 377.675566,
-    "mark_price": 492.80999755859375,
-    "stop_loss": null,
-    "take_profit": null,
-    "unrealized_pnl": 3270.903576,
-    "realized_pnl": null,
-    "exit_price": null,
-    "exit_reason": null,
-    "confidence": 0.7061,
-    "strategy": "equity_analyst",
-    "mode": "paper",
-    "opened_at": "2026-06-11T13:16:37.752469+00:00",
-    "closed_at": null,
-    "analysis": null,
-    "entries": [
-      {
-        "price": 393.001431,
-        "date": "2026-06-11T13:16:37.752469+00:00",
-        "shares": 3.019932
-      },
-      {
-        "price": 387.36,
-        "date": "2026-06-12T16:37:37.774923+00:00",
-        "shares": 2.581511
-      },
-      {
-        "price": 378.85,
-        "date": "2026-06-17T19:34:27.838723+00:00",
-        "shares": 2.638731
-      },
-      {
-        "price": 375.24,
-        "date": "2026-06-18T13:36:13.420815+00:00",
-        "shares": 2.639149
-      },
-      {
-        "price": 375.339976,
-        "date": "2026-06-19T13:04:46.938400+00:00",
-        "shares": 3.166979
-      },
-      {
-        "price": 376.35,
-        "date": "2026-06-20T13:13:16.154614+00:00",
-        "shares": 3.162889
-      },
-      {
-        "price": 375.65,
-        "date": "2026-06-20T19:36:53.051041+00:00",
-        "shares": 2.635741
-      },
-      {
-        "price": 379.17,
-        "date": "2026-06-22T14:08:09.851438+00:00",
-        "shares": 3.153994
-      },
-      {
-        "price": 373.557024,
-        "date": "2026-06-24T13:05:18.655364+00:00",
-        "shares": 2.674226
-      },
-      {
-        "price": 361.33,
-        "date": "2026-06-25T13:08:52.109337+00:00",
-        "shares": 2.736278
+        "price": 210.13,
+        "date": "2026-08-04T16:35:36.436547+00:00",
+        "shares": 6.168154
       }
     ]
   },
@@ -587,9 +615,9 @@
     "ticker": "META",
     "side": "buy",
     "status": "expired",
-    "shares": 6.012947,
-    "entry_price": 565.446488,
-    "mark_price": 563.2899780273438,
+    "shares": 7.899948,
+    "entry_price": 582.282322,
+    "mark_price": 635.9298706054688,
     "stop_loss": null,
     "take_profit": null,
     "unrealized_pnl": null,
@@ -600,8 +628,11 @@
     "strategy": "equity_analyst",
     "mode": "paper",
     "opened_at": "2026-06-15T13:27:24.191930+00:00",
-    "closed_at": "2026-07-09T07:36:50.549584+00:00",
-    "analysis": null,
+    "closed_at": "2026-08-05T16:50:22.436039+00:00",
+    "analysis": {
+      "signal_class": "core_dca",
+      "horizon": "long-term"
+    },
     "entries": [
       {
         "price": 566.97998046875,
@@ -617,6 +648,11 @@
         "price": 563.2899780273438,
         "date": "2026-07-01T04:58:48.886827+00:00",
         "shares": 2.130341
+      },
+      {
+        "price": 635.9298706054688,
+        "date": "2026-07-21T14:36:01.153076+00:00",
+        "shares": 1.887001
       }
     ]
   },
@@ -625,9 +661,9 @@
     "ticker": "NVDA",
     "side": "buy",
     "status": "expired",
-    "shares": 16.5983,
-    "entry_price": 204.84026,
-    "mark_price": 204.64999389648438,
+    "shares": 28.865849,
+    "entry_price": 204.393785,
+    "mark_price": 204.02999877929688,
     "stop_loss": null,
     "take_profit": null,
     "unrealized_pnl": null,
@@ -638,8 +674,11 @@
     "strategy": "equity_analyst",
     "mode": "paper",
     "opened_at": "2026-06-15T13:27:24.551734+00:00",
-    "closed_at": "2026-07-09T07:36:45.029575+00:00",
-    "analysis": null,
+    "closed_at": "2026-08-05T16:50:22.691839+00:00",
+    "analysis": {
+      "signal_class": "core_dca",
+      "horizon": "long-term"
+    },
     "entries": [
       {
         "price": 205.19000244140625,
@@ -655,6 +694,16 @@
         "price": 204.64999389648438,
         "date": "2026-06-19T14:06:02.354554+00:00",
         "shares": 4.886392
+      },
+      {
+        "price": 203.52999877929688,
+        "date": "2026-07-14T12:00:37.801158+00:00",
+        "shares": 5.895937
+      },
+      {
+        "price": 204.02999877929688,
+        "date": "2026-07-21T14:36:01.755508+00:00",
+        "shares": 6.371612
       }
     ]
   },
@@ -663,9 +712,9 @@
     "ticker": "MSFT",
     "side": "buy",
     "status": "expired",
-    "shares": 8.660201,
-    "entry_price": 369.506426,
-    "mark_price": 352.8299865722656,
+    "shares": 11.817846,
+    "entry_price": 372.31825,
+    "mark_price": 380.0299987792969,
     "stop_loss": null,
     "take_profit": null,
     "unrealized_pnl": null,
@@ -676,8 +725,11 @@
     "strategy": "equity_analyst",
     "mode": "paper",
     "opened_at": "2026-06-15T13:27:25.315703+00:00",
-    "closed_at": "2026-07-09T07:36:49.889758+00:00",
-    "analysis": null,
+    "closed_at": "2026-08-05T16:50:18.661768+00:00",
+    "analysis": {
+      "signal_class": "core_dca",
+      "horizon": "long-term"
+    },
     "entries": [
       {
         "price": 390.739990234375,
@@ -693,6 +745,126 @@
         "price": 352.8299865722656,
         "date": "2026-06-26T13:21:53.004875+00:00",
         "shares": 2.834226
+      },
+      {
+        "price": 380.0299987792969,
+        "date": "2026-07-14T13:41:02.235997+00:00",
+        "shares": 3.157645
+      }
+    ]
+  },
+  {
+    "id": "45",
+    "ticker": "META",
+    "side": "buy",
+    "status": "open",
+    "shares": 34.872429,
+    "entry_price": 595.187044,
+    "mark_price": 730.219970703125,
+    "stop_loss": null,
+    "take_profit": null,
+    "unrealized_pnl": 4708.926133,
+    "realized_pnl": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "confidence": 0.8608,
+    "strategy": "equity_analyst",
+    "mode": "paper",
+    "opened_at": "2026-06-22T14:08:08.679563+00:00",
+    "closed_at": null,
+    "analysis": {
+      "signal_class": "core_dca"
+    },
+    "entries": [
+      {
+        "price": 573.26,
+        "date": "2026-06-22T14:08:08.679563+00:00",
+        "shares": 1.6863060000000003
+      },
+      {
+        "price": 564.684706,
+        "date": "2026-06-22T19:35:41.191916+00:00",
+        "shares": 2.124947
+      },
+      {
+        "price": 563.82,
+        "date": "2026-06-23T13:08:59.910426+00:00",
+        "shares": 1.773521
+      },
+      {
+        "price": 568.91,
+        "date": "2026-06-23T14:20:46.056209+00:00",
+        "shares": 1.753002
+      },
+      {
+        "price": 562.2,
+        "date": "2026-06-24T13:05:17.731527+00:00",
+        "shares": 2.134472
+      },
+      {
+        "price": 561.27,
+        "date": "2026-06-24T14:05:55.871760+00:00",
+        "shares": 2.134946
+      },
+      {
+        "price": 549.601722,
+        "date": "2026-06-25T13:08:51.048854+00:00",
+        "shares": 2.15181
+      },
+      {
+        "price": 548.235431,
+        "date": "2026-06-25T14:07:43.848871+00:00",
+        "shares": 2.188783
+      },
+      {
+        "price": 549.304584,
+        "date": "2026-06-26T19:38:40.632863+00:00",
+        "shares": 2.18162
+      },
+      {
+        "price": 612.85,
+        "date": "2026-07-01T14:39:38.799710+00:00",
+        "shares": 1.630975
+      },
+      {
+        "price": 578.73,
+        "date": "2026-07-09T05:43:53.836626+00:00",
+        "shares": 1.989654
+      },
+      {
+        "price": 662.18,
+        "date": "2026-07-13T05:40:30.798079+00:00",
+        "shares": 1.793159
+      },
+      {
+        "price": 666.08,
+        "date": "2026-07-13T12:37:20.123827+00:00",
+        "shares": 1.942589
+      },
+      {
+        "price": 650.0,
+        "date": "2026-07-14T12:00:37.505156+00:00",
+        "shares": 1.522696
+      },
+      {
+        "price": 657.85,
+        "date": "2026-07-15T11:09:33.011937+00:00",
+        "shares": 1.815321
+      },
+      {
+        "price": 669.45,
+        "date": "2026-07-16T13:54:44.629979+00:00",
+        "shares": 1.941777
+      },
+      {
+        "price": 634.17,
+        "date": "2026-07-17T14:35:41.136545+00:00",
+        "shares": 2.044251
+      },
+      {
+        "price": 581.73,
+        "date": "2026-08-04T16:35:35.988177+00:00",
+        "shares": 2.0626
       }
     ]
   },
@@ -758,156 +930,16 @@
     ]
   },
   {
-    "id": "80",
-    "ticker": "META",
-    "side": "buy",
-    "status": "submitted",
-    "shares": 16.999048,
-    "entry_price": 641.212427,
-    "mark_price": 581.7899780273438,
-    "stop_loss": null,
-    "take_profit": null,
-    "unrealized_pnl": null,
-    "realized_pnl": null,
-    "exit_price": null,
-    "exit_reason": null,
-    "confidence": 0.8509,
-    "strategy": "equity_analyst",
-    "mode": "paper",
-    "opened_at": "2026-07-09T05:43:53.836626+00:00",
-    "closed_at": null,
-    "analysis": {
-      "signal_class": "core_dca"
-    },
-    "entries": [
-      {
-        "price": 603.1199951171875,
-        "date": "2026-07-09T05:43:53.836626+00:00",
-        "shares": 1.989654
-      },
-      {
-        "price": 669.2100219726562,
-        "date": "2026-07-13T05:40:30.798079+00:00",
-        "shares": 1.793159
-      },
-      {
-        "price": 669.2100219726562,
-        "date": "2026-07-13T12:37:20.123827+00:00",
-        "shares": 1.942589
-      },
-      {
-        "price": 656.72998046875,
-        "date": "2026-07-14T12:00:37.505156+00:00",
-        "shares": 1.522696
-      },
-      {
-        "price": 661.0399780273438,
-        "date": "2026-07-15T11:09:33.011937+00:00",
-        "shares": 1.815321
-      },
-      {
-        "price": 669.489990234375,
-        "date": "2026-07-16T13:54:44.629979+00:00",
-        "shares": 1.941777
-      },
-      {
-        "price": 635.9298706054688,
-        "date": "2026-07-17T14:35:41.136545+00:00",
-        "shares": 2.044251
-      },
-      {
-        "price": 635.9298706054688,
-        "date": "2026-07-21T14:36:01.153076+00:00",
-        "shares": 1.887001
-      },
-      {
-        "price": 581.7899780273438,
-        "date": "2026-08-04T16:35:35.988177+00:00",
-        "shares": 2.0626
-      }
-    ]
-  },
-  {
-    "id": "81",
-    "ticker": "NVDA",
-    "side": "buy",
-    "status": "submitted",
-    "shares": 53.487261,
-    "entry_price": 207.526052,
-    "mark_price": 210.75999450683594,
-    "stop_loss": null,
-    "take_profit": null,
-    "unrealized_pnl": null,
-    "realized_pnl": null,
-    "exit_price": null,
-    "exit_reason": null,
-    "confidence": 0.7993,
-    "strategy": "equity_analyst",
-    "mode": "paper",
-    "opened_at": "2026-07-09T05:43:54.127013+00:00",
-    "closed_at": null,
-    "analysis": {
-      "signal_class": "core_dca"
-    },
-    "entries": [
-      {
-        "price": 204.1199951171875,
-        "date": "2026-07-09T05:43:54.127013+00:00",
-        "shares": 7.348619
-      },
-      {
-        "price": 210.9600067138672,
-        "date": "2026-07-13T05:40:31.134204+00:00",
-        "shares": 5.688282
-      },
-      {
-        "price": 210.9600067138672,
-        "date": "2026-07-13T12:26:30.525633+00:00",
-        "shares": 6.162305
-      },
-      {
-        "price": 203.52999877929688,
-        "date": "2026-07-14T12:00:37.801158+00:00",
-        "shares": 5.895937
-      },
-      {
-        "price": 211.8000030517578,
-        "date": "2026-07-15T11:09:33.303297+00:00",
-        "shares": 6.137866
-      },
-      {
-        "price": 207.75999450683594,
-        "date": "2026-07-16T13:54:44.932096+00:00",
-        "shares": 4.813246
-      },
-      {
-        "price": 204.02999877929688,
-        "date": "2026-07-17T14:35:41.464230+00:00",
-        "shares": 4.90124
-      },
-      {
-        "price": 204.02999877929688,
-        "date": "2026-07-21T14:36:01.755508+00:00",
-        "shares": 6.371612
-      },
-      {
-        "price": 210.75999450683594,
-        "date": "2026-08-04T16:35:36.436547+00:00",
-        "shares": 6.168154
-      }
-    ]
-  },
-  {
     "id": "82",
     "ticker": "SCHW",
     "side": "buy",
-    "status": "submitted",
+    "status": "open",
     "shares": 33.19081,
-    "entry_price": 102.437997,
-    "mark_price": 102.37999725341797,
+    "entry_price": 101.857148,
+    "mark_price": 95.33000183105469,
     "stop_loss": null,
     "take_profit": null,
-    "unrealized_pnl": null,
+    "unrealized_pnl": -216.641253,
     "realized_pnl": null,
     "exit_price": null,
     "exit_reason": null,
@@ -921,94 +953,19 @@
     },
     "entries": [
       {
-        "price": 101.69999694824219,
+        "price": 101.11,
         "date": "2026-07-09T05:43:54.411480+00:00",
         "shares": 9.832842
       },
       {
-        "price": 103.12000274658203,
+        "price": 103.1,
         "date": "2026-07-13T05:40:31.515905+00:00",
         "shares": 11.636928
       },
       {
-        "price": 102.37999725341797,
+        "price": 101.25,
         "date": "2026-07-14T12:00:38.093537+00:00",
         "shares": 11.72104
-      }
-    ]
-  },
-  {
-    "id": "83",
-    "ticker": "MSFT",
-    "side": "buy",
-    "status": "submitted",
-    "shares": 6.288025,
-    "entry_price": 381.677821,
-    "mark_price": 380.0299987792969,
-    "stop_loss": null,
-    "take_profit": null,
-    "unrealized_pnl": null,
-    "realized_pnl": null,
-    "exit_price": null,
-    "exit_reason": null,
-    "confidence": 0.7094,
-    "strategy": "equity_analyst",
-    "mode": "paper",
-    "opened_at": "2026-07-09T05:43:54.697709+00:00",
-    "closed_at": null,
-    "analysis": {
-      "signal_class": "core_dca"
-    },
-    "entries": [
-      {
-        "price": 383.3399963378906,
-        "date": "2026-07-09T05:43:54.697709+00:00",
-        "shares": 3.13038
-      },
-      {
-        "price": 380.0299987792969,
-        "date": "2026-07-14T13:41:02.235997+00:00",
-        "shares": 3.157645
-      }
-    ]
-  },
-  {
-    "id": "87",
-    "ticker": "LLY",
-    "side": "buy",
-    "status": "submitted",
-    "shares": 2.697065,
-    "entry_price": 1186.474923,
-    "mark_price": 1181.8699951171875,
-    "stop_loss": null,
-    "take_profit": null,
-    "unrealized_pnl": null,
-    "realized_pnl": null,
-    "exit_price": null,
-    "exit_reason": null,
-    "confidence": 0.7187,
-    "strategy": "equity_analyst",
-    "mode": "paper",
-    "opened_at": "2026-07-13T05:40:31.852605+00:00",
-    "closed_at": null,
-    "analysis": {
-      "signal_class": "core_dca"
-    },
-    "entries": [
-      {
-        "price": 1188.5799560546875,
-        "date": "2026-07-13T05:40:31.852605+00:00",
-        "shares": 1.009608
-      },
-      {
-        "price": 1188.5799560546875,
-        "date": "2026-07-13T12:37:20.656181+00:00",
-        "shares": 0.84134
-      },
-      {
-        "price": 1181.8699951171875,
-        "date": "2026-07-14T12:00:38.399187+00:00",
-        "shares": 0.846117
       }
     ]
   },
@@ -1016,13 +973,13 @@
     "id": "96",
     "ticker": "MU",
     "side": "buy",
-    "status": "submitted",
-    "shares": 7.213871,
-    "entry_price": 914.903922,
-    "mark_price": 896.60498046875,
+    "status": "open",
+    "shares": 10.380925,
+    "entry_price": 919.152943,
+    "mark_price": 771.030029296875,
     "stop_loss": null,
     "take_profit": null,
-    "unrealized_pnl": null,
+    "unrealized_pnl": -1537.652853,
     "realized_pnl": null,
     "exit_price": null,
     "exit_reason": null,
@@ -1037,34 +994,49 @@
     },
     "entries": [
       {
-        "price": 967.6500244140625,
+        "price": 966.0,
         "date": "2026-07-14T14:43:04.547977+00:00",
         "shares": 1.033431
       },
       {
-        "price": 983.1199951171875,
+        "price": 963.39,
         "date": "2026-07-15T11:09:32.719999+00:00",
         "shares": 1.220604
       },
       {
-        "price": 856.594970703125,
+        "price": 856.3,
         "date": "2026-07-16T13:54:44.308412+00:00",
         "shares": 1.400895
       },
       {
-        "price": 862.64501953125,
+        "price": 862.26,
         "date": "2026-07-17T14:35:40.801028+00:00",
         "shares": 1.159225
       },
       {
-        "price": 934.2899780273438,
+        "price": 934.03,
         "date": "2026-07-21T14:36:00.381951+00:00",
         "shares": 1.284398
       },
       {
-        "price": 896.60498046875,
+        "price": 896.42,
         "date": "2026-08-04T16:35:35.641956+00:00",
         "shares": 1.115318
+      },
+      {
+        "price": 916.97,
+        "date": "2026-08-05T15:25:55.827033+00:00",
+        "shares": 1.416624
+      },
+      {
+        "price": 912.87,
+        "date": "2026-08-27T20:28:07.566820+00:00",
+        "shares": 1.282887
+      },
+      {
+        "price": 1066.716,
+        "date": "2026-09-30T19:38:48.899349+00:00",
+        "shares": 0.467543
       }
     ]
   },
@@ -1072,13 +1044,13 @@
     "id": "97",
     "ticker": "ADBE",
     "side": "buy",
-    "status": "submitted",
-    "shares": 22.515218,
-    "entry_price": 226.513468,
-    "mark_price": 230.77000427246094,
+    "status": "open",
+    "shares": 17.985822,
+    "entry_price": 227.865891,
+    "mark_price": 205.05999755859375,
     "stop_loss": null,
     "take_profit": null,
-    "unrealized_pnl": null,
+    "unrealized_pnl": -410.182735,
     "realized_pnl": null,
     "exit_price": null,
     "exit_reason": null,
@@ -1093,29 +1065,55 @@
     },
     "entries": [
       {
-        "price": 222.89999389648438,
+        "price": 222.8,
         "date": "2026-07-14T14:43:04.857149+00:00",
         "shares": 4.486317
       },
       {
-        "price": 220.77999877929688,
-        "date": "2026-07-15T11:09:33.597599+00:00",
-        "shares": 4.529396
-      },
-      {
-        "price": 224.75010681152344,
+        "price": 224.7,
         "date": "2026-07-16T13:54:45.235708+00:00",
         "shares": 4.894325
       },
       {
-        "price": 234.08999633789062,
+        "price": 234.05,
         "date": "2026-07-17T14:35:41.799488+00:00",
         "shares": 4.271861
       },
       {
-        "price": 230.77000427246094,
+        "price": 230.59,
         "date": "2026-07-21T14:36:02.770284+00:00",
         "shares": 4.333319
+      }
+    ]
+  },
+  {
+    "id": "101",
+    "ticker": "ADBE",
+    "side": "buy",
+    "status": "expired",
+    "shares": 4.529396,
+    "entry_price": 220.779999,
+    "mark_price": 220.77999877929688,
+    "stop_loss": null,
+    "take_profit": null,
+    "unrealized_pnl": null,
+    "realized_pnl": null,
+    "exit_price": null,
+    "exit_reason": "broker_expired_unfilled",
+    "confidence": 0.7428,
+    "strategy": "equity_analyst",
+    "mode": "paper",
+    "opened_at": "2026-07-15T11:09:33.597599+00:00",
+    "closed_at": "2026-08-05T16:50:20.057470+00:00",
+    "analysis": {
+      "signal_class": "core_dca",
+      "horizon": "long-term"
+    },
+    "entries": [
+      {
+        "price": 220.77999877929688,
+        "date": "2026-07-15T11:09:33.597599+00:00",
+        "shares": 4.529396
       }
     ]
   },
@@ -1123,13 +1121,13 @@
     "id": "117",
     "ticker": "BX",
     "side": "buy",
-    "status": "submitted",
-    "shares": 8.770968,
-    "entry_price": 136.815002,
-    "mark_price": 136.81500244140625,
+    "status": "open",
+    "shares": 26.504979,
+    "entry_price": 128.189734,
+    "mark_price": 113.54000091552734,
     "stop_loss": null,
     "take_profit": null,
-    "unrealized_pnl": null,
+    "unrealized_pnl": -388.290858,
     "realized_pnl": null,
     "exit_price": null,
     "exit_reason": null,
@@ -1144,9 +1142,55 @@
     },
     "entries": [
       {
-        "price": 136.81500244140625,
+        "price": 136.79228,
         "date": "2026-08-04T16:35:36.781980+00:00",
         "shares": 8.770968
+      },
+      {
+        "price": 135.61,
+        "date": "2026-08-05T15:25:56.292409+00:00",
+        "shares": 8.84434
+      },
+      {
+        "price": 112.319628,
+        "date": "2026-09-30T19:38:49.201512+00:00",
+        "shares": 8.889671
+      }
+    ]
+  },
+  {
+    "id": "122",
+    "ticker": "OXY",
+    "side": "buy",
+    "status": "open",
+    "shares": 38.3425,
+    "entry_price": 57.354071,
+    "mark_price": 51.93000030517578,
+    "stop_loss": null,
+    "take_profit": null,
+    "unrealized_pnl": -207.972429,
+    "realized_pnl": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "confidence": 0.8836,
+    "strategy": "equity_analyst",
+    "mode": "paper",
+    "opened_at": "2026-08-27T20:28:07.218757+00:00",
+    "closed_at": null,
+    "analysis": {
+      "signal_class": "core_dca",
+      "horizon": "long-term"
+    },
+    "entries": [
+      {
+        "price": 59.13,
+        "date": "2026-08-27T20:28:07.218757+00:00",
+        "shares": 20.280548
+      },
+      {
+        "price": 55.36,
+        "date": "2026-09-30T19:38:48.583615+00:00",
+        "shares": 18.061952
       }
     ]
   }

@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-08-05T06:54:05.818731+00:00",
+  "generated_at": "2026-12-24T13:54:43.099474+00:00",
   "total_commitments": 25,
   "equity_trades": {
-    "total": 116,
-    "closed": 10,
-    "open": 56,
-    "realized_pnl": -18.277936,
-    "win_rate": 0.5,
-    "avg_confidence": 0.780484
+    "total": 131,
+    "closed": 26,
+    "open": 88,
+    "realized_pnl": 1157.477841,
+    "win_rate": 0.807692,
+    "avg_confidence": 0.788538
   },
   "strategies": [
     {
       "name": "equity_analyst",
-      "count": 113
+      "count": 128
     },
     {
       "name": "research_static",
